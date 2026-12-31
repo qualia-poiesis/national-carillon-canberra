@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 94592,
-    "path": "\\\\?\\C:\\github\\poiesis\\national-carillon-canberra\\dist\\national-carillon-canberra.10d",
+    "path": "\\/?/<workspace>/poiesis\\national-carillon-canberra/dist\\national-carillon-canberra.10d",
     "sha256": "65e9d7a04d90f03c4311ee427b9970bd02f658fb3de4144dd91f8e62f513655c"
   },
   "textures": {
