@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 612864,
-    "path": "\\\\?\\C:\\github\\poiesis\\national-carillon-canberra\\dist\\national-carillon-canberra.10d",
+    "path": "national-carillon-canberra/dist/national-carillon-canberra.10d",
     "sha256": "4429491109d3a9ee2f901227fae4f1050228af110a65cb6876845cfa8d123831"
   },
   "textures": {
     "asset_key": "outputs/national-carillon-canberra.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\national-carillon-canberra\\dist\\national-carillon-canberra.hmc",
+    "hmc_path": "national-carillon-canberra/dist/national-carillon-canberra.hmc",
     "hmc_sha256": "948405f8901799938354ea564dd4758b162833e7febd43405350fa79a15da47f",
     "requested": 0,
     "resident": 0
